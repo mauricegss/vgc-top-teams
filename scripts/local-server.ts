@@ -1,0 +1,133 @@
+/**
+ * Servidor de API LOCAL — testa o app inteiro sem Upstash e sem Vercel.
+ *
+ * Uso:
+ *   npm run dev            (API na 3001 + frontend na 5173 — recomendado)
+ *   npm run dev:api        (só a API, com --watch)
+ *   npm run dev:web        (só o frontend)
+ *
+ * O Vite faz proxy de /api para cá (vite.config.ts). Os dados ficam em
+ * `.local-store.json` na raiz do projeto.
+ */
+import { createServer } from 'node:http';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import { URL } from 'node:url';
+
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+import eventsHandler from '../api/events/index';
+import eventHandler from '../api/events/[slug]';
+import healthHandler from '../api/health';
+import seedHandler from '../api/seed';
+import syncHandler from '../api/sync';
+import type { ApiRequest, ApiResponse } from '../lib/http';
+
+const PORT = Number(process.env.API_PORT ?? 3001);
+
+// Carrega `.env` da raiz (se existir) sem dependências.
+const envPath = resolve(process.cwd(), '.env');
+if (existsSync(envPath)) {
+  for (const line of readFileSync(envPath, 'utf8').split(/\r?\n/)) {
+    const match = line.match(/^\s*([A-Za-z0-9_]+)\s*=\s*(.*)\s*$/);
+    if (match && process.env[match[1]] === undefined) {
+      process.env[match[1]] = match[2].replace(/^["']|["']$/g, '');
+    }
+  }
+}
+
+type Handler = (req: ApiRequest, res: ApiResponse) => unknown;
+
+const routes: Record<string, Handler> = {
+  '/api/events': eventsHandler,
+  '/api/health': healthHandler,
+  '/api/seed': seedHandler,
+  '/api/sync': syncHandler,
+};
+
+function adaptRes(res: ServerResponse): ApiResponse {
+  const apiRes: ApiResponse = {
+    status(code: number) {
+      res.statusCode = code;
+      return apiRes;
+    },
+    json(body: unknown) {
+      if (!res.headersSent) {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('Cache-Control', 'no-store');
+      }
+      res.end(JSON.stringify(body));
+    },
+  };
+  return apiRes;
+}
+
+async function readBody(req: IncomingMessage): Promise<unknown> {
+  const chunks: Buffer[] = [];
+  for await (const chunk of req) chunks.push(chunk as Buffer);
+  if (chunks.length === 0) return undefined;
+  try {
+    return JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  } catch {
+    return undefined;
+  }
+}
+
+const server = createServer(async (req, res) => {
+  const url = new URL(req.url ?? '/', `http://localhost:${PORT}`);
+  const apiRes = adaptRes(res);
+
+  let handler = routes[url.pathname];
+  let slug: string | undefined;
+
+  const dynamic = url.pathname.match(/^\/api\/events\/([^/]+)$/);
+  if (dynamic) {
+    handler = eventHandler;
+    slug = decodeURIComponent(dynamic[1]);
+  }
+
+  if (!handler) {
+    apiRes.status(404).json({ error: `Rota não encontrada: ${url.pathname}` });
+    return;
+  }
+
+  const query: Record<string, string | string[] | undefined> = {};
+  url.searchParams.forEach((value, key) => {
+    const existing = query[key];
+    if (existing === undefined) query[key] = value;
+    else if (Array.isArray(existing)) existing.push(value);
+    else query[key] = [existing, value];
+  });
+  if (slug) query.slug = slug;
+
+  const method = req.method ?? 'GET';
+  const body =
+    method === 'POST' || method === 'PUT' || method === 'DELETE'
+      ? await readBody(req)
+      : undefined;
+
+  const apiReq: ApiRequest = {
+    method,
+    query,
+    body,
+    headers: req.headers as Record<string, string | string[] | undefined>,
+  };
+
+  try {
+    await handler(apiReq, apiRes);
+  } catch (error) {
+    console.error(`Erro em ${method} ${url.pathname}:`, error);
+    if (!res.headersSent) {
+      apiRes.status(500).json({
+        error:
+          error instanceof Error ? error.message : 'Erro interno no servidor local.',
+      });
+    }
+  }
+});
+
+server.listen(PORT, () => {
+  console.log(`API local rodando em http://localhost:${PORT}`);
+  console.log('   Rotas: /api/events · /api/events/:slug · /api/health · /api/seed · /api/sync');
+  console.log('   Armazenamento: .local-store.json (apague o arquivo para zerar)');
+});

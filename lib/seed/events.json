@@ -1,0 +1,6236 @@
+{
+  "season": "2027",
+  "format": "Regulation Set M-C",
+  "generatedAt": "2026-12-15T12:58:34.790Z",
+  "syncedAt": "2026-12-15T12:58:34.790Z",
+  "events": [
+    {
+      "slug": "2027-las-vegas",
+      "name": "2027 Las Vegas Regional Championships",
+      "shortName": "Las Vegas Regional",
+      "level": "Regional",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "city": "Las Vegas, Nevada",
+      "country": "USA",
+      "countryName": "United States",
+      "format": "Regulation Set M-C",
+      "playerCount": 984,
+      "champion": "Raghav Malaviya",
+      "placements": [
+        {
+          "rank": 1,
+          "record": "10-2",
+          "country": "IND",
+          "player": "Raghav Malaviya",
+          "twitter": "https://x.com/ragimali",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Delphox Mega",
+                "dexName": "Delphox-Mega",
+                "sprite": "delphox-mega",
+                "types": [
+                  "Fire",
+                  "Psychic"
+                ],
+                "item": "Delphoxite",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Nasty Plot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Garchomp Mega Z",
+                "dexName": "Garchomp-Mega-Z",
+                "sprite": "garchomp-mega-z",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Garchompite Z",
+                "ability": "Rough Skin",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Earth Power",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Power Gem",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Iron Head",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Low Kick",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  }
+                ]
+              },
+              {
+                "species": "Torkoal",
+                "dexName": "Torkoal",
+                "sprite": "torkoal",
+                "types": [
+                  "Fire"
+                ],
+                "item": "Charcoal",
+                "ability": "Drought",
+                "nature": "Quiet",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Eruption",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Sassy",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Venusaur",
+                "dexName": "Venusaur",
+                "sprite": "venusaur",
+                "types": [
+                  "Grass",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Chlorophyll",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Sleep Powder",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Leaf Storm",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/F5kRAPjF",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 2,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Ian Holdeman",
+          "twitter": "https://x.com/ian_holdeman",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Froslass Mega",
+                "dexName": "Froslass-Mega",
+                "sprite": "froslass-mega",
+                "types": [
+                  "Ice",
+                  "Ghost"
+                ],
+                "item": "Froslassite",
+                "ability": "Cursed Body",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Blizzard",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aurora Veil",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Throat Chop",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Gunk Shot",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Muddy Water",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Coil",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Garchomp",
+                "dexName": "Garchomp",
+                "sprite": "garchomp",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Rough Skin",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Stomping Tantrum",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Dragon Claw",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Rock Tomb",
+                    "type": "Rock"
+                  }
+                ]
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Life Orb",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/KjYwCyBR",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 3,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Conner Pietrusinski",
+          "twitter": "https://x.com/Conner138382472",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Froslass Mega",
+                "dexName": "Froslass-Mega",
+                "sprite": "froslass-mega",
+                "types": [
+                  "Ice",
+                  "Ghost"
+                ],
+                "item": "Froslassite",
+                "ability": "Cursed Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Blizzard",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aurora Veil",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Mystic Water",
+                "ability": "Adaptability",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Volcarona",
+                "dexName": "Volcarona",
+                "sprite": "volcarona",
+                "types": [
+                  "Bug",
+                  "Fire"
+                ],
+                "item": "Focus Sash",
+                "ability": "Flame Body",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Overheat",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Struggle Bug",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Rage Powder",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Gunk Shot",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/B9IDSbZx",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 4,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Joseph Ugarte",
+          "twitter": "https://x.com/JoeUX9",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Charizard Mega Y",
+                "dexName": "Charizard-Mega-Y",
+                "sprite": "charizard-mega-y",
+                "types": [
+                  "Fire",
+                  "Flying"
+                ],
+                "item": "Charizardite Y",
+                "ability": "Blaze",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Ancient Power",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Chople Berry",
+                "ability": "Intimidate",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Darkest Lariat",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Quiet",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Thunderbolt",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  }
+                ]
+              },
+              {
+                "species": "Sylveon",
+                "dexName": "Sylveon",
+                "sprite": "sylveon",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Fairy Feather",
+                "ability": "Pixilate",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Yawn",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Venusaur",
+                "dexName": "Venusaur",
+                "sprite": "venusaur",
+                "types": [
+                  "Grass",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Chlorophyll",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Leaf Storm",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Sleep Powder",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Garchomp",
+                "dexName": "Garchomp",
+                "sprite": "garchomp",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Rough Skin",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Stomping Tantrum",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Dragon Claw",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Earthquake",
+                    "type": "Ground"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/P0zg3rZO",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 5,
+          "record": "10-2",
+          "country": "GTM",
+          "player": "Benny Vasquez",
+          "twitter": "https://x.com/BennyVGC_",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Delphox Mega",
+                "dexName": "Delphox-Mega",
+                "sprite": "delphox-mega",
+                "types": [
+                  "Fire",
+                  "Psychic"
+                ],
+                "item": "Delphoxite",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Nasty Plot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Floette Mega",
+                "dexName": "Floette-Mega",
+                "sprite": "floette-mega",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Floettite",
+                "ability": "Flower Veil",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Dazzling Gleam",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Calm Mind",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Throat Chop",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  }
+                ]
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Poison Touch",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Poison Jab",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Quick Guard",
+                    "type": "Fighting"
+                  }
+                ]
+              },
+              {
+                "species": "Sinistcha",
+                "dexName": "Sinistcha",
+                "sprite": "sinistcha",
+                "types": [
+                  "Grass",
+                  "Ghost"
+                ],
+                "item": "Colbur Berry",
+                "ability": "Hospitality",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Matcha Gotcha",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Rage Powder",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/YJw7Gobm",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 6,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Ethan Rauchwerk",
+          "twitter": "https://x.com/EthanRauchs",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Froslass Mega",
+                "dexName": "Froslass-Mega",
+                "sprite": "froslass-mega",
+                "types": [
+                  "Ice",
+                  "Ghost"
+                ],
+                "item": "Froslassite",
+                "ability": "Cursed Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Blizzard",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aurora Veil",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "Psychic Seed",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Gunk Shot",
+                    "type": "Poison"
+                  }
+                ]
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Muddy Water",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Coil",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Recover",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  }
+                ]
+              },
+              {
+                "species": "Armarouge",
+                "dexName": "Armarouge",
+                "sprite": "armarouge",
+                "types": [
+                  "Fire",
+                  "Psychic"
+                ],
+                "item": "Life Orb",
+                "ability": "Flash Fire",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Expanding Force",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Armor Cannon",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Indeedee F",
+                "dexName": "Indeedee-F",
+                "sprite": "indeedee-female",
+                "types": [
+                  "Psychic",
+                  "Normal"
+                ],
+                "item": "Rocky Helmet",
+                "ability": "Psychic Surge",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Follow Me",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Sing",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/tJSiCvnR",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 7,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Thomas Irwin",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Charizard Mega Y",
+                "dexName": "Charizard-Mega-Y",
+                "sprite": "charizard-mega-y",
+                "types": [
+                  "Fire",
+                  "Flying"
+                ],
+                "item": "Charizardite Y",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Solar Beam",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Darkest Lariat",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  }
+                ]
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Gunk Shot",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Rock Tomb",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Coil",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Muddy Water",
+                    "type": "Water"
+                  }
+                ]
+              },
+              {
+                "species": "Dragapult",
+                "dexName": "Dragapult",
+                "sprite": "dragapult",
+                "types": [
+                  "Dragon",
+                  "Ghost"
+                ],
+                "item": "Life Orb",
+                "ability": "Clear Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Will-O-Wisp",
+                    "type": "Fire"
+                  }
+                ]
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/1Do2Ew49",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        },
+        {
+          "rank": 8,
+          "record": "10-2",
+          "country": "USA",
+          "player": "Devyn Powers",
+          "twitter": "https://x.com/BlubVGC",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Swampert Mega",
+                "dexName": "Swampert-Mega",
+                "sprite": "swampert-mega",
+                "types": [
+                  "Water",
+                  "Ground"
+                ],
+                "item": "Swampertite",
+                "ability": "Torrent",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Earthquake",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Ice Punch",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Gengar Mega",
+                "dexName": "Gengar-Mega",
+                "sprite": "gengar-mega",
+                "types": [
+                  "Ghost",
+                  "Poison"
+                ],
+                "item": "Gengarite",
+                "ability": "Cursed Body",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Will-O-Wisp",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Pelipper",
+                "dexName": "Pelipper",
+                "sprite": "pelipper",
+                "types": [
+                  "Water",
+                  "Flying"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Drizzle",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hurricane",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Grimmsnarl",
+                "dexName": "Grimmsnarl",
+                "sprite": "grimmsnarl",
+                "types": [
+                  "Dark",
+                  "Fairy"
+                ],
+                "item": "Light Clay",
+                "ability": "Prankster",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Spirit Break",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Reflect",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Light Screen",
+                    "type": "Psychic"
+                  }
+                ]
+              },
+              {
+                "species": "Archaludon",
+                "dexName": "Archaludon",
+                "sprite": "archaludon",
+                "types": [
+                  "Steel",
+                  "Dragon"
+                ],
+                "item": "Leftovers",
+                "ability": "Stamina",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dragon Pulse",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Electro Shot",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Snarl",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              },
+              {
+                "species": "Dragonite",
+                "dexName": "Dragonite",
+                "sprite": "dragonite",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Life Orb",
+                "ability": "Inner Focus",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dragon Claw",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Superpower",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Extreme Speed",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/AlLuPe7k",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              }
+            ]
+          },
+          "note": "Spread not published — the official list only includes items, abilities, natures and moves."
+        }
+      ],
+      "links": [
+        {
+          "label": "Victory Road event page",
+          "url": "https://victoryroad.pro/2027-las-vegas/"
+        }
+      ],
+      "updatedAt": "2026-12-15T12:58:33.979Z"
+    },
+    {
+      "slug": "2027-stuttgart",
+      "name": "2027 Stuttgart Regional Championships",
+      "shortName": "Stuttgart Regional",
+      "level": "Regional",
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-29",
+      "city": "Stuttgart",
+      "country": "DEU",
+      "countryName": "Germany",
+      "format": "Regulation Set M-C",
+      "playerCount": 892,
+      "champion": "Koen van Cann",
+      "placements": [
+        {
+          "rank": 1,
+          "record": "10-2",
+          "country": "NLD",
+          "player": "Koen van Cann",
+          "twitter": "https://x.com/koon_ky",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 1,
+                  "spa": 0,
+                  "spd": 5,
+                  "spe": 28
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  }
+                ],
+                "stats": {
+                  "hp": 7,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 17,
+                  "spd": 10,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 1
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Arcanine Hisui",
+                "dexName": "Arcanine-Hisui",
+                "sprite": "arcanine-hisui",
+                "types": [
+                  "Fire",
+                  "Rock"
+                ],
+                "item": "Focus Sash",
+                "ability": "Rock Head",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Head Smash",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Extreme Speed",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 1,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "Grassy Seed",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Acrobatics",
+                    "type": "Flying"
+                  }
+                ],
+                "stats": {
+                  "hp": 0,
+                  "atk": 32,
+                  "def": 2,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "U-turn",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 26,
+                  "atk": 15,
+                  "def": 16,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 8
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/bxz66AXQ",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/5c69fd4d0f100991",
+                "author": "Koen van Cann (@koon_ky)",
+                "includesStats": true,
+                "note": "Stat spread from the player's shared team (replica code JUS5PKYWKR; paste via VGCPastes)."
+              },
+              {
+                "kind": "player",
+                "label": "Player's shared team post on X",
+                "pill": "X post",
+                "url": "https://x.com/koon_ky/status/2127174107791761601",
+                "author": "Koen van Cann (@koon_ky)",
+                "includesStats": true,
+                "note": "Post where the player shared the team and replica code JUS5PKYWKR."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "record": "10-2",
+          "country": "DNK",
+          "player": "Frederik Høj Nielsen",
+          "twitter": "https://x.com/Hoej_Hs",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Charizard Mega Y",
+                "dexName": "Charizard-Mega-Y",
+                "sprite": "charizard-mega-y",
+                "types": [
+                  "Fire",
+                  "Flying"
+                ],
+                "item": "Charizardite Y",
+                "ability": "Blaze",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Ancient Power",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 30,
+                  "atk": 0,
+                  "def": 25,
+                  "spa": 1,
+                  "spd": 10,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Primarina",
+                "dexName": "Primarina",
+                "sprite": "primarina",
+                "types": [
+                  "Water",
+                  "Fairy"
+                ],
+                "item": "Leftovers",
+                "ability": "Liquid Voice",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Calm Mind",
+                    "type": "Psychic"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 29,
+                  "spa": 5,
+                  "spd": 0,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Chople Berry",
+                "ability": "Intimidate",
+                "nature": "Sassy",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Snarl",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 14,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Annihilape",
+                "dexName": "Annihilape",
+                "sprite": "annihilape",
+                "types": [
+                  "Fighting",
+                  "Ghost"
+                ],
+                "item": "Spell Tag",
+                "ability": "Defiant",
+                "nature": "Brave",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Rage Fist",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Drain Punch",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Bulk Up",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 5,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 29,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Thunderbolt",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Beat Up",
+                    "type": "Dark"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 0,
+                  "def": 20,
+                  "spa": 0,
+                  "spd": 17,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Venusaur",
+                "dexName": "Venusaur",
+                "sprite": "venusaur",
+                "types": [
+                  "Grass",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Chlorophyll",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Sleep Powder",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Leaf Storm",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/UuV912MJ",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/3fc65edf904820fa",
+                "author": "Frederik Høj Nielsen (@Hoej_Hs)",
+                "includesStats": true,
+                "note": "Stat spread from the player's shared team (replica code YCGFDA1FLX; paste via VGCPastes, shared with Nikolaj Høj)."
+              },
+              {
+                "kind": "player",
+                "label": "Player's shared team post on X",
+                "pill": "X post",
+                "url": "https://x.com/Hoej_Hs/status/2127094027166347448",
+                "author": "Frederik Høj Nielsen (@Hoej_Hs)",
+                "includesStats": true,
+                "note": "Post where the player shared the team and replica code YCGFDA1FLX."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "record": "11-1",
+          "country": "FRA",
+          "player": "Antoine Guyader",
+          "twitter": "https://x.com/AntoineDG26",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Dragonite Mega",
+                "dexName": "Dragonite-Mega",
+                "sprite": "dragonite-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Dragoninite",
+                "ability": "Multiscale",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dragon Pulse",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 13,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 20,
+                  "spd": 1,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Floette Mega",
+                "dexName": "Floette-Mega",
+                "sprite": "floette-mega",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Floettite",
+                "ability": "Flower Veil",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Draining Kiss",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Dazzling Gleam",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Calm Mind",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 22,
+                  "atk": 0,
+                  "def": 17,
+                  "spa": 5,
+                  "spd": 0,
+                  "spe": 22
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Adaptability",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Flip Turn",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  }
+                ],
+                "stats": {
+                  "hp": 0,
+                  "atk": 26,
+                  "def": 8,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Taunt",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 0,
+                  "def": 6,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 28
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Rock Tomb",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 22,
+                  "atk": 17,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 12,
+                  "spe": 15
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 25,
+                  "def": 1,
+                  "spa": 0,
+                  "spd": 15,
+                  "spe": 1
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/WkSFgQnZ",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/95df30a60aa79845",
+                "author": "Antoine Guyader (@AntoineDG26)",
+                "includesStats": true,
+                "note": "Stat spread published by the player (owner's paste, replica code 93XG403UJ6; built with Karl & Rayan)."
+              },
+              {
+                "kind": "player",
+                "label": "Player's team post on X",
+                "pill": "X post",
+                "url": "https://x.com/AntoineDG26/status/2127458052433485851",
+                "author": "Antoine Guyader (@AntoineDG26)",
+                "includesStats": true,
+                "note": "Post where the player shared the owner-built paste and replica code 93XG403UJ6."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "record": "10-2",
+          "country": "ITA",
+          "player": "Federico Camporesi",
+          "twitter": "https://x.com/FedeCampoVGC",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Froslass Mega",
+                "dexName": "Froslass-Mega",
+                "sprite": "froslass-mega",
+                "types": [
+                  "Ice",
+                  "Ghost"
+                ],
+                "item": "Froslassite",
+                "ability": "Cursed Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Blizzard",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aurora Veil",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 1,
+                  "spd": 3,
+                  "spe": 30
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 13,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 13,
+                  "spd": 8,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Mystic Water",
+                "ability": "Adaptability",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 18,
+                  "def": 1,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 18
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Black Glasses",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 3
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 12,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 8,
+                  "spe": 22
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Life Orb",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 29,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 13
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/qjujvJhb",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/487f78e2eb21e5cf",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176932195",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "record": "11-1",
+          "country": "ITA",
+          "player": "Luca Ceribelli",
+          "twitter": "https://x.com/cereevgc",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Charizard Mega Y",
+                "dexName": "Charizard-Mega-Y",
+                "sprite": "charizard-mega-y",
+                "types": [
+                  "Fire",
+                  "Flying"
+                ],
+                "item": "Charizardite Y",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Ancient Power",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 10,
+                  "atk": 0,
+                  "def": 1,
+                  "spa": 23,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Chople Berry",
+                "ability": "Intimidate",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Darkest Lariat",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 15,
+                  "def": 7,
+                  "spa": 0,
+                  "spd": 5,
+                  "spe": 8
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 0,
+                  "def": 17,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sylveon",
+                "dexName": "Sylveon",
+                "sprite": "sylveon",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Fairy Feather",
+                "ability": "Pixilate",
+                "nature": "Quiet",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Yawn",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 19,
+                  "atk": 0,
+                  "def": 27,
+                  "spa": 20,
+                  "spd": 0,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Venusaur",
+                "dexName": "Venusaur",
+                "sprite": "venusaur",
+                "types": [
+                  "Grass",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Chlorophyll",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Leaf Storm",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Sleep Powder",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rhyperior",
+                "dexName": "Rhyperior",
+                "sprite": "rhyperior",
+                "types": [
+                  "Ground",
+                  "Rock"
+                ],
+                "item": "Life Orb",
+                "ability": "Solid Rock",
+                "nature": "Brave",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Rock Wrecker",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 5,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/CUowlpXa",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/a06734890eeb9de4",
+                "author": "Luca Ceribelli (@cereevgc)",
+                "includesStats": true,
+                "note": "Stat spread from the player's shared team (replica code E04L04HXNR; paste via VGCPastes)."
+              },
+              {
+                "kind": "player",
+                "label": "Player's shared team post on X",
+                "pill": "X post",
+                "url": "https://x.com/cereevgc/status/2127058477159797075",
+                "author": "Luca Ceribelli (@cereevgc)",
+                "includesStats": true,
+                "note": "Post where the player shared the team and replica code E04L04HXNR."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 6,
+          "record": "10-2",
+          "country": "ITA",
+          "player": "Matteo Ghisini",
+          "twitter": "https://x.com/Ghiso__",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Staraptor Mega",
+                "dexName": "Staraptor-Mega",
+                "sprite": "staraptor-mega",
+                "types": [
+                  "Normal",
+                  "Flying"
+                ],
+                "item": "Staraptite",
+                "ability": "Intimidate",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Brave Bird",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 25,
+                  "atk": 9,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Glimmora Mega",
+                "dexName": "Glimmora-Mega",
+                "sprite": "glimmora-mega",
+                "types": [
+                  "Rock",
+                  "Poison"
+                ],
+                "item": "Glimmoranite",
+                "ability": "Toxic Debris",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Power Gem",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Earth Power",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Spiky Shield",
+                    "type": "Grass"
+                  }
+                ],
+                "stats": {
+                  "hp": 19,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 20,
+                  "spd": 0,
+                  "spe": 27
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Black Glasses",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 3
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Volcarona",
+                "dexName": "Volcarona",
+                "sprite": "volcarona",
+                "types": [
+                  "Bug",
+                  "Fire"
+                ],
+                "item": "Focus Sash",
+                "ability": "Flame Body",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Overheat",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Struggle Bug",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Rage Powder",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 0,
+                  "def": 1,
+                  "spa": 4,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Dragapult",
+                "dexName": "Dragapult",
+                "sprite": "dragapult",
+                "types": [
+                  "Dragon",
+                  "Ghost"
+                ],
+                "item": "Life Orb",
+                "ability": "Clear Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Will-O-Wisp",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Light Screen",
+                    "type": "Psychic"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 9
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/P4GwgJBj",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/4edca08f6eeaa97c",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176932195",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 7,
+          "record": "10-2",
+          "country": "FRA",
+          "player": "Louis Fontvieille",
+          "twitter": "https://x.com/SuperPawmi",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Froslass Mega",
+                "dexName": "Froslass-Mega",
+                "sprite": "froslass-mega",
+                "types": [
+                  "Ice",
+                  "Ghost"
+                ],
+                "item": "Froslassite",
+                "ability": "Cursed Body",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Blizzard",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aurora Veil",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 4,
+                  "spa": 3,
+                  "spd": 4,
+                  "spe": 23
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Garchomp Mega Z",
+                "dexName": "Garchomp-Mega-Z",
+                "sprite": "garchomp-mega-z",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Garchompite Z",
+                "ability": "Rough Skin",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Power Gem",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Earth Power",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 6,
+                  "atk": 0,
+                  "def": 7,
+                  "spa": 29,
+                  "spd": 0,
+                  "spe": 24
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Swords Dance",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 3
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 15,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 4,
+                  "spe": 15
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Toxapex",
+                "dexName": "Toxapex",
+                "sprite": "toxapex",
+                "types": [
+                  "Poison",
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Regenerator",
+                "nature": "Relaxed",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Infestation",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Toxic",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Wide Guard",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Baneful Bunker",
+                    "type": "Poison"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 18,
+                  "spa": 0,
+                  "spd": 16,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 9
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/4H9VZivp",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/2427c6043816a602",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176932195",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 8,
+          "record": "10-2",
+          "country": "SGP",
+          "player": "Marcus Koh",
+          "twitter": "https://x.com/CalcVGC",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Charizard Mega Y",
+                "dexName": "Charizard-Mega-Y",
+                "sprite": "charizard-mega-y",
+                "types": [
+                  "Fire",
+                  "Flying"
+                ],
+                "item": "Charizardite Y",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Solar Beam",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 16,
+                  "atk": 0,
+                  "def": 18,
+                  "spa": 7,
+                  "spd": 0,
+                  "spe": 25
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 13,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 13,
+                  "spd": 8,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Adaptability",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Flip Turn",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  }
+                ],
+                "stats": {
+                  "hp": 0,
+                  "atk": 26,
+                  "def": 8,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Poison Touch",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Thunderbolt",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 0,
+                  "def": 15,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Mudsdale",
+                "dexName": "Mudsdale",
+                "sprite": "mudsdale",
+                "types": [
+                  "Ground"
+                ],
+                "item": "Life Orb",
+                "ability": "Inner Focus",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Heavy Slam",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 32,
+                  "def": 2,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/vC44n2vH",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/d5178b727210d74b",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176932195",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Victory Road event page",
+          "url": "https://victoryroad.pro/2027-stuttgart/"
+        },
+        {
+          "label": "Marco Fiero recreations (Patreon)",
+          "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176932195"
+        }
+      ],
+      "updatedAt": "2026-12-15T12:58:34.745Z"
+    },
+    {
+      "slug": "2027-laic",
+      "name": "2027 Latin America International Championships",
+      "shortName": "LAIC",
+      "level": "International",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-22",
+      "city": "São Paulo",
+      "country": "BRA",
+      "countryName": "Brazil",
+      "format": "Regulation Set M-C",
+      "playerCount": 652,
+      "champion": "Masahiro Taoka",
+      "placements": [
+        {
+          "rank": 1,
+          "record": "10-2",
+          "country": "JPN",
+          "player": "Masahiro Taoka",
+          "twitter": "https://x.com/last_dress3",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Gengar Mega",
+                "dexName": "Gengar-Mega",
+                "sprite": "gengar-mega",
+                "types": [
+                  "Ghost",
+                  "Poison"
+                ],
+                "item": "Gengarite",
+                "ability": "Cursed Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Perish Song",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 2,
+                  "spd": 21,
+                  "spe": 11
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Swampert Mega",
+                "dexName": "Swampert-Mega",
+                "sprite": "swampert-mega",
+                "types": [
+                  "Water",
+                  "Ground"
+                ],
+                "item": "Swampertite",
+                "ability": "Torrent",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Ice Punch",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 1,
+                  "atk": 30,
+                  "def": 6,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 29
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Chople Berry",
+                "ability": "Intimidate",
+                "nature": "Relaxed",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 14,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Archaludon",
+                "dexName": "Archaludon",
+                "sprite": "archaludon",
+                "types": [
+                  "Steel",
+                  "Dragon"
+                ],
+                "item": "Leftovers",
+                "ability": "Stamina",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Electro Shot",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Snarl",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 1,
+                  "spa": 1,
+                  "spd": 19,
+                  "spe": 13
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Politoed",
+                "dexName": "Politoed",
+                "sprite": "politoed",
+                "types": [
+                  "Water"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Drizzle",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Perish Song",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 22,
+                  "spa": 11,
+                  "spd": 1,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Occa Berry",
+                "ability": "Grassy Surge",
+                "nature": "Relaxed",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "U-turn",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 9,
+                  "spa": 0,
+                  "spd": 25,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/lNqW18HG",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/7d5d6bd8c614e74e",
+                "author": "Masahiro Taoka (@last_dress3)",
+                "includesStats": true,
+                "note": "Stat spread published by the player; matches his written team report and in-game Team ID N4BL4FBR4D."
+              },
+              {
+                "kind": "player",
+                "label": "Player's team post on X",
+                "pill": "X post",
+                "url": "https://x.com/last_dress3/status/2124633616093507923",
+                "author": "Masahiro Taoka (@last_dress3)",
+                "includesStats": true,
+                "note": "Post where the player shared the team, replica code N4BL4FBR4D and Poképaste."
+              },
+              {
+                "kind": "article",
+                "label": "Team report (Hatena Blog)",
+                "pill": "Report",
+                "url": "https://soprano3yuiui.hatenablog.com/entry/2026/11/27/191059",
+                "author": "Masahiro Taoka",
+                "includesStats": true,
+                "note": "Player-written report with each spread, final stats and Team ID N4BL4FBR4D."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "record": "11-1",
+          "country": "USA",
+          "player": "Emilio Forbes",
+          "twitter": "https://x.com/gazemilyy",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Delphox Mega",
+                "dexName": "Delphox-Mega",
+                "sprite": "delphox-mega",
+                "types": [
+                  "Fire",
+                  "Psychic"
+                ],
+                "item": "Delphoxite",
+                "ability": "Blaze",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Nasty Plot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 0,
+                  "atk": 0,
+                  "def": 2,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Garchomp Mega Z",
+                "dexName": "Garchomp-Mega-Z",
+                "sprite": "garchomp-mega-z",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Garchompite Z",
+                "ability": "Rough Skin",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Earth Power",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Power Gem",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 6,
+                  "atk": 0,
+                  "def": 7,
+                  "spa": 29,
+                  "spd": 0,
+                  "spe": 24
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Farigiraf",
+                "dexName": "Farigiraf",
+                "sprite": "farigiraf",
+                "types": [
+                  "Normal",
+                  "Psychic"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Armor Tail",
+                "nature": "Sassy",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Psychic",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Trick Room",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 0,
+                  "def": 15,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Life Orb",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Iron Head",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Low Kick",
+                    "type": "Fighting"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Torkoal",
+                "dexName": "Torkoal",
+                "sprite": "torkoal",
+                "types": [
+                  "Fire"
+                ],
+                "item": "Charcoal",
+                "ability": "Drought",
+                "nature": "Quiet",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Eruption",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Weather Ball",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 2,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Venusaur",
+                "dexName": "Venusaur",
+                "sprite": "venusaur",
+                "types": [
+                  "Grass",
+                  "Poison"
+                ],
+                "item": "Focus Sash",
+                "ability": "Chlorophyll",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Leaf Storm",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Sludge Bomb",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Sleep Powder",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 1,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 32,
+                  "spd": 1,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/AqTAWWL5",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/a5e5c27cae327370",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "record": "10-2",
+          "country": "JPN",
+          "player": "Yuma Kinugawa",
+          "twitter": "https://x.com/kinurincipall",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Tyranitar Mega",
+                "dexName": "Tyranitar-Mega",
+                "sprite": "tyranitar-mega",
+                "types": [
+                  "Rock",
+                  "Dark"
+                ],
+                "item": "Tyranitarite",
+                "ability": "Sand Stream",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Knock Off",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Dragon Dance",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 16,
+                  "atk": 18,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 13,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 13,
+                  "spd": 8,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Gunk Shot",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Coaching",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 1,
+                  "def": 25,
+                  "spa": 0,
+                  "spd": 4,
+                  "spe": 4
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Excadrill",
+                "dexName": "Excadrill",
+                "sprite": "excadrill",
+                "types": [
+                  "Ground",
+                  "Steel"
+                ],
+                "item": "Focus Sash",
+                "ability": "Sand Rush",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Iron Head",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Rindo Berry",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Scald",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Ice Beam",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Icy Wind",
+                    "type": "Ice"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 27,
+                  "spa": 0,
+                  "spd": 5,
+                  "spe": 2
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sinistcha",
+                "dexName": "Sinistcha",
+                "sprite": "sinistcha",
+                "types": [
+                  "Grass",
+                  "Ghost"
+                ],
+                "item": "Coba Berry",
+                "ability": "Hospitality",
+                "nature": "Bold",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Matcha Gotcha",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Strength Sap",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Rage Powder",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 14,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/R21M7cNq",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/2275130346a6a0fb",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "record": "10-2",
+          "country": "ESP",
+          "player": "Samuel Pereira",
+          "twitter": "https://x.com/SamuVGC_",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 28,
+                  "atk": 0,
+                  "def": 14,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 24
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Staraptor Mega",
+                "dexName": "Staraptor-Mega",
+                "sprite": "staraptor-mega",
+                "types": [
+                  "Normal",
+                  "Flying"
+                ],
+                "item": "Staraptite",
+                "ability": "Intimidate",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Brave Bird",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 29,
+                  "atk": 2,
+                  "def": 1,
+                  "spa": 0,
+                  "spd": 2,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Arcanine Hisui",
+                "dexName": "Arcanine-Hisui",
+                "sprite": "arcanine-hisui",
+                "types": [
+                  "Fire",
+                  "Rock"
+                ],
+                "item": "Focus Sash",
+                "ability": "Rock Head",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Head Smash",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Extreme Speed",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 1,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 1,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Gholdengo",
+                "dexName": "Gholdengo",
+                "sprite": "gholdengo",
+                "types": [
+                  "Steel",
+                  "Ghost"
+                ],
+                "item": "Life Orb",
+                "ability": "Good as Gold",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Make It Rain",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Nasty Plot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 32,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Muddy Water",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Coil",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 32,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 2
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 31,
+                  "atk": 25,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 2,
+                  "spe": 8
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/257lMMUZ",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/9dd11c10ad931fc9",
+                "author": "Samuel Pereira (@SamuVGC_)",
+                "includesStats": true,
+                "note": "Stat spread published by the player via X (owner's Poképaste, replica code PTM8CUKRJX; reviewed by Champions Dex)."
+              },
+              {
+                "kind": "player",
+                "label": "Player's team post on X",
+                "pill": "X post",
+                "url": "https://x.com/SamuVGC_/status/2124314376668877202",
+                "author": "Samuel Pereira (@SamuVGC_)",
+                "includesStats": true,
+                "note": "Post where the player shared the team, replica code PTM8CUKRJX and Poképaste."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 5,
+          "record": "11-1",
+          "country": "JPN",
+          "player": "Kandai Nagatome",
+          "twitter": "https://x.com/sdlnfo",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Floette Mega",
+                "dexName": "Floette-Mega",
+                "sprite": "floette-mega",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Floettite",
+                "ability": "Flower Veil",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Draining Kiss",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Calm Mind",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 28,
+                  "atk": 0,
+                  "def": 11,
+                  "spa": 5,
+                  "spd": 0,
+                  "spe": 22
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Salamence Mega",
+                "dexName": "Salamence-Mega",
+                "sprite": "salamence-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Salamencite",
+                "ability": "Intimidate",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Draco Meteor",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 13,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 13,
+                  "spd": 8,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Helping Hand",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 11,
+                  "spa": 0,
+                  "spd": 21,
+                  "spe": 2
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Focus Sash",
+                "ability": "Adaptability",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Liquidation",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sneasler",
+                "dexName": "Sneasler",
+                "sprite": "sneasler",
+                "types": [
+                  "Fighting",
+                  "Poison"
+                ],
+                "item": "White Herb",
+                "ability": "Unburden",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dire Claw",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 3,
+                  "def": 5,
+                  "spa": 0,
+                  "spd": 4,
+                  "spe": 22
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Life Orb",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 22,
+                  "atk": 31,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 13
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/RoFSCs7j",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/4ba609ebd28e4e24",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 6,
+          "record": "11-1",
+          "country": "DEU",
+          "player": "Louis Markl",
+          "twitter": "https://x.com/Louisvgc",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 4,
+                  "spa": 0,
+                  "spd": 7,
+                  "spe": 23
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Floette Mega",
+                "dexName": "Floette-Mega",
+                "sprite": "floette-mega",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Floettite",
+                "ability": "Flower Veil",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Dazzling Gleam",
+                    "type": "Fairy"
+                  },
+                  {
+                    "name": "Calm Mind",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Moonblast",
+                    "type": "Fairy"
+                  }
+                ],
+                "stats": {
+                  "hp": 28,
+                  "atk": 0,
+                  "def": 14,
+                  "spa": 15,
+                  "spd": 0,
+                  "spe": 9
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Incineroar",
+                "dexName": "Incineroar",
+                "sprite": "incineroar",
+                "types": [
+                  "Fire",
+                  "Dark"
+                ],
+                "item": "Sitrus Berry",
+                "ability": "Intimidate",
+                "nature": "Careful",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Parting Shot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Throat Chop",
+                    "type": "Dark"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 9,
+                  "spa": 0,
+                  "spd": 20,
+                  "spe": 5
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Adaptability",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flip Turn",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Wave Crash",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  }
+                ],
+                "stats": {
+                  "hp": 0,
+                  "atk": 26,
+                  "def": 8,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Volcarona",
+                "dexName": "Volcarona",
+                "sprite": "volcarona",
+                "types": [
+                  "Bug",
+                  "Fire"
+                ],
+                "item": "Leftovers",
+                "ability": "Flame Body",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Heat Wave",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Quiver Dance",
+                    "type": "Bug"
+                  },
+                  {
+                    "name": "Struggle Bug",
+                    "type": "Bug"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 10,
+                  "spa": 5,
+                  "spd": 1,
+                  "spe": 18
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Life Orb",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  }
+                ],
+                "stats": {
+                  "hp": 24,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 7,
+                  "spe": 3
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/AtsFbnpg",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "player",
+                "label": "Player-published spread (Poképaste)",
+                "pill": "Player paste",
+                "url": "https://pokepast.es/6592f1630e4c780f",
+                "author": "Louis Markl (@Louisvgc)",
+                "includesStats": true,
+                "note": "Owner's stat spread for the same six sets (items, abilities, natures and moves match this LAIC open team list); the paste is titled Stuttgart Regional 2027 Top 16, replica code 6YL39K7KT6."
+              },
+              {
+                "kind": "player",
+                "label": "Player's Stuttgart Top 16 team post on X (same six sets)",
+                "pill": "X post",
+                "url": "https://x.com/Louisvgc/status/2127048382606684636",
+                "author": "Louis Markl (@Louisvgc)",
+                "includesStats": true,
+                "note": "Post where the player shared the team, replica code 6YL39K7KT6 and Poképaste."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 7,
+          "record": "10-2",
+          "country": "MEX",
+          "player": "Daniel Núñez",
+          "twitter": "https://x.com/Daibaa_",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 14,
+                  "atk": 0,
+                  "def": 29,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 23
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Dragonite Mega",
+                "dexName": "Dragonite-Mega",
+                "sprite": "dragonite-mega",
+                "types": [
+                  "Dragon",
+                  "Flying"
+                ],
+                "item": "Dragoninite",
+                "ability": "Inner Focus",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dragon Pulse",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Flamethrower",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 9,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 25,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Basculegion",
+                "dexName": "Basculegion",
+                "sprite": "basculegion",
+                "types": [
+                  "Water",
+                  "Ghost"
+                ],
+                "item": "Focus Sash",
+                "ability": "Adaptability",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Aqua Jet",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Liquidation",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Last Respects",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Kingambit",
+                "dexName": "Kingambit",
+                "sprite": "kingambit",
+                "types": [
+                  "Dark",
+                  "Steel"
+                ],
+                "item": "Chople Berry",
+                "ability": "Defiant",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Sucker Punch",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Kowtow Cleave",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Iron Head",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Low Kick",
+                    "type": "Fighting"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 25,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 9
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Sylveon",
+                "dexName": "Sylveon",
+                "sprite": "sylveon",
+                "types": [
+                  "Fairy"
+                ],
+                "item": "Fairy Feather",
+                "ability": "Pixilate",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Hyper Voice",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Hyper Beam",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Quick Attack",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Detect",
+                    "type": "Fighting"
+                  }
+                ],
+                "stats": {
+                  "hp": 7,
+                  "atk": 0,
+                  "def": 24,
+                  "spa": 20,
+                  "spd": 0,
+                  "spe": 15
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Garchomp",
+                "dexName": "Garchomp",
+                "sprite": "garchomp",
+                "types": [
+                  "Dragon",
+                  "Ground"
+                ],
+                "item": "Choice Scarf",
+                "ability": "Rough Skin",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Dragon Claw",
+                    "type": "Dragon"
+                  },
+                  {
+                    "name": "Earthquake",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Stomping Tantrum",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Rock Slide",
+                    "type": "Rock"
+                  }
+                ],
+                "stats": {
+                  "hp": 2,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/VvrE3XM7",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/3ab607d41ae8a67c",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        },
+        {
+          "rank": 8,
+          "record": "10-2",
+          "country": "FRA",
+          "player": "Adam Cherfaoui",
+          "twitter": "https://x.com/Shao_VG",
+          "team": {
+            "pokemon": [
+              {
+                "species": "Raichu Mega Y",
+                "dexName": "Raichu-Mega-Y",
+                "sprite": "raichu-mega-y",
+                "types": [
+                  "Electric"
+                ],
+                "item": "Raichunite Y",
+                "ability": "Lightning Rod",
+                "nature": "Timid",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Zap Cannon",
+                    "type": "Electric"
+                  },
+                  {
+                    "name": "Focus Blast",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 14,
+                  "atk": 0,
+                  "def": 29,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 23
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Staraptor Mega",
+                "dexName": "Staraptor-Mega",
+                "sprite": "staraptor-mega",
+                "types": [
+                  "Normal",
+                  "Flying"
+                ],
+                "item": "Staraptite",
+                "ability": "Intimidate",
+                "nature": "Jolly",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Close Combat",
+                    "type": "Fighting"
+                  },
+                  {
+                    "name": "Brave Bird",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Tailwind",
+                    "type": "Flying"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 25,
+                  "atk": 9,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Arcanine Hisui",
+                "dexName": "Arcanine-Hisui",
+                "sprite": "arcanine-hisui",
+                "types": [
+                  "Fire",
+                  "Rock"
+                ],
+                "item": "Focus Sash",
+                "ability": "Rock Head",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Flare Blitz",
+                    "type": "Fire"
+                  },
+                  {
+                    "name": "Head Smash",
+                    "type": "Rock"
+                  },
+                  {
+                    "name": "Extreme Speed",
+                    "type": "Normal"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 1,
+                  "atk": 32,
+                  "def": 1,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 32
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Gholdengo",
+                "dexName": "Gholdengo",
+                "sprite": "gholdengo",
+                "types": [
+                  "Steel",
+                  "Ghost"
+                ],
+                "item": "Life Orb",
+                "ability": "Good as Gold",
+                "nature": "Modest",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Make It Rain",
+                    "type": "Steel"
+                  },
+                  {
+                    "name": "Shadow Ball",
+                    "type": "Ghost"
+                  },
+                  {
+                    "name": "Nasty Plot",
+                    "type": "Dark"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 27,
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 7,
+                  "spd": 20,
+                  "spe": 12
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Milotic",
+                "dexName": "Milotic",
+                "sprite": "milotic",
+                "types": [
+                  "Water"
+                ],
+                "item": "Leftovers",
+                "ability": "Competitive",
+                "nature": "Calm",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Muddy Water",
+                    "type": "Water"
+                  },
+                  {
+                    "name": "Coil",
+                    "type": "Poison"
+                  },
+                  {
+                    "name": "Hypnosis",
+                    "type": "Psychic"
+                  },
+                  {
+                    "name": "Protect",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 0,
+                  "def": 27,
+                  "spa": 0,
+                  "spd": 5,
+                  "spe": 2
+                },
+                "statsKind": "stat-points"
+              },
+              {
+                "species": "Rillaboom",
+                "dexName": "Rillaboom",
+                "sprite": "rillaboom",
+                "types": [
+                  "Grass"
+                ],
+                "item": "Miracle Seed",
+                "ability": "Grassy Surge",
+                "nature": "Adamant",
+                "level": 50,
+                "moves": [
+                  {
+                    "name": "Wood Hammer",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "Grassy Glide",
+                    "type": "Grass"
+                  },
+                  {
+                    "name": "High Horsepower",
+                    "type": "Ground"
+                  },
+                  {
+                    "name": "Fake Out",
+                    "type": "Normal"
+                  }
+                ],
+                "stats": {
+                  "hp": 32,
+                  "atk": 32,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 2,
+                  "spe": 0
+                },
+                "statsKind": "stat-points"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "open-team-list",
+                "label": "Open team list (OTS)",
+                "pill": "Official list",
+                "url": "https://vrpastes.com/jBAV6Hkn",
+                "author": "Victory Road / VRPastes",
+                "includesStats": false,
+                "note": "Official open team list: items, abilities, natures and moves."
+              },
+              {
+                "kind": "recreation",
+                "label": "Recreated spreads (Poképaste)",
+                "pill": "Recreation",
+                "url": "https://pokepast.es/90e081853f5e8f98",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Spreads recreated from streams and videos — not confirmed by the player."
+              },
+              {
+                "kind": "article",
+                "label": "Free Marco Fiero Patreon post",
+                "pill": "Patreon post",
+                "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668",
+                "author": "Marco Fiero",
+                "includesStats": true,
+                "note": "Public post with recreations for all eight Top 8 teams."
+              }
+            ]
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Victory Road event page",
+          "url": "https://victoryroad.pro/2027-laic/"
+        },
+        {
+          "label": "Marco Fiero recreations (Patreon)",
+          "url": "https://www.patreon.com/marcofiero/posts/recreation-teams-176460668"
+        }
+      ],
+      "updatedAt": "2026-12-15T12:58:34.630Z"
+    }
+  ],
+  "pendingEvents": [
+    {
+      "slug": "2027-singapore-pbl",
+      "name": "2027 Singapore Premier Ball League",
+      "shortName": "Singapore PBL",
+      "date": "2026-12-12",
+      "city": "Singapore",
+      "country": "SGP",
+      "countryName": "Singapore",
+      "level": "Premier Ball League",
+      "url": "https://victoryroad.pro/2027-singapore-pbl/",
+      "note": "Top cut not published on Victory Road yet."
+    },
+    {
+      "slug": "2027-hong-kong-pbl",
+      "name": "2027 Hong Kong Premier Ball League",
+      "shortName": "Hong Kong PBL",
+      "date": "2026-12-05",
+      "city": "Hong Kong",
+      "country": "HKG",
+      "countryName": "Hong Kong",
+      "level": "Premier Ball League",
+      "url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+      "note": "Top cut not published on Victory Road yet."
+    }
+  ]
+}

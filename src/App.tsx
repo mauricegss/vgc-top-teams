@@ -133,7 +133,7 @@ export default function App() {
       : null;
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-ink text-slate-200">
+    <div className="flex h-dvh flex-col overflow-hidden bg-ink-950 text-paper">
       <AppBar
         season={payload.season}
         format={payload.format}
@@ -144,14 +144,14 @@ export default function App() {
       />
 
       <div className="flex min-h-0 flex-1">
-        <div className="hidden w-[264px] shrink-0 border-r border-line lg:block">
+        <div className="hidden w-[264px] shrink-0 border-r border-ink-800 lg:block">
           <TournamentSidebar payload={payload} activeSlug={selectedEvent?.slug} />
         </div>
 
         {selectedEvent ? (
           <>
             <div
-              className={`min-h-0 w-full shrink-0 border-r border-line lg:flex lg:w-[344px] ${
+              className={`min-h-0 w-full shrink-0 border-r border-ink-800 lg:flex lg:w-[332px] ${
                 activePlacement ? 'hidden' : 'flex'
               }`}
             >
@@ -171,20 +171,18 @@ export default function App() {
           </>
         ) : (
           <main className="flex min-h-0 min-w-0 flex-1 flex-col items-center justify-center px-6 text-center">
-            <span className="text-[10.5px] font-semibold uppercase tracking-[0.16em] text-slate-500">
-              404 · Event not found
-            </span>
-            <h1 className="mt-2 font-display text-xl font-bold text-white">
+            <span className="text-[13px] font-medium text-warn">404 · Event not found</span>
+            <h1 className="mt-2 font-display text-2xl font-semibold text-paper sm:text-3xl">
               That event isn&apos;t in the archive yet.
             </h1>
-            <p className="mt-2 max-w-sm text-[12.5px] leading-relaxed text-slate-400">
+            <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
               We only add an event after its full Top 8 and team lists are published.
               {missing ? ` “${missing}” is not one of them.` : ''}
             </p>
             {payload.events[0] && (
               <a
                 href={`#/events/${payload.events[0].slug}`}
-                className="focus-ring mt-4 inline-flex h-9 items-center gap-1.5 rounded-md bg-lime px-3.5 text-[12px] font-semibold text-[#0a0f05] transition-colors hover:bg-lime-soft"
+                className="mt-4 inline-flex h-10 items-center gap-1.5 rounded-md bg-accent px-4 text-[13px] font-semibold text-on-accent transition-colors hover:bg-accent-soft"
               >
                 Open latest event
               </a>

@@ -1,126 +1,177 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 @import 'tailwindcss';
 
-@theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
-
-  --color-ink: #05070a;
-  --color-ink-soft: #090d13;
-  --color-panel: #0c1118;
-  --color-panel-2: #101722;
-  --color-line: #1d2733;
-  --color-line-soft: #151d27;
-  --color-muted: #8b98a9;
-  --color-lime: #c8f751;
-  --color-lime-soft: #e4ffa1;
-  --color-violet: #8b5cf6;
-  --color-sky: #38bdf8;
-  --color-amber: #fbbf24;
-
-  --shadow-glow: 0 0 0 1px rgb(200 247 81 / 0.18), 0 18px 60px -20px rgb(200 247 81 / 0.35);
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/barlow-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/barlow-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/barlow-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/barlow-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/barlow-condensed-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/barlow-condensed-700.woff2') format('woff2');
 }
 
-@layer base {
-  * {
-    border-color: var(--color-line);
-  }
+@theme {
+  --font-sans: 'Barlow', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
-  html {
-    scroll-behavior: smooth;
-  }
+  --color-ink-950: #101311;
+  --color-ink-900: #151915;
+  --color-ink-850: #1b201b;
+  --color-ink-800: #222822;
+  --color-ink-700: #313931;
+  --color-ink-600: #4a554a;
 
-  html,
-  body,
-  #root {
-    height: 100%;
-  }
+  --color-paper: #f2ebdc;
+  --color-paper-dim: #c9c0ae;
+  --color-muted: #a39b8a;
+  --color-faint: #89867a;
 
-  body {
-    overflow: hidden;
-    background-color: var(--color-ink);
-    color: #dbe4ef;
-    font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
-  }
+  --color-accent: #e0ad55;
+  --color-accent-soft: #f0c675;
+  --color-on-accent: #19150d;
 
-  ::selection {
-    background: var(--color-lime);
-    color: #0a0d0a;
-  }
+  --color-link: #8ac7b1;
+  --color-link-soft: #b2decf;
+  --color-ok: #7cc7a8;
+  --color-warn: #e5b164;
+  --color-danger: #f19683;
+  --color-raise: #e9b35c;
+  --color-lower: #86b7d6;
+}
 
-  ::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #070a0f;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #26313f;
-    border-radius: 999px;
-    border: 2px solid #070a0f;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #36465a;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-ink-950);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b332c;
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #465248;
+  background-clip: content-box;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 @layer components {
-  .card-surface {
-    @apply rounded-2xl border border-line bg-panel/80 backdrop-blur-sm;
+  .icon-btn {
+    display: inline-flex;
+    height: 2.5rem;
+    width: 2.5rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.375rem;
+    border: 1px solid color-mix(in oklab, var(--color-ink-600) 80%, transparent);
+    background: var(--color-ink-850);
+    color: var(--color-muted);
+    cursor: pointer;
+    transition:
+      color 150ms ease,
+      border-color 150ms ease,
+      background 150ms ease;
   }
-
-  .focus-ring {
-    @apply outline-none focus-visible:ring-2 focus-visible:ring-lime/70 focus-visible:ring-offset-2 focus-visible:ring-offset-ink;
-  }
-
-  .bg-grid {
-    background-image:
-      linear-gradient(to right, rgb(255 255 255 / 0.035) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(255 255 255 / 0.035) 1px, transparent 1px);
-    background-size: 44px 44px;
-  }
-
-  .text-balance {
-    text-wrap: balance;
+  .icon-btn:hover {
+    color: var(--color-paper);
+    border-color: var(--color-accent);
+    background: var(--color-ink-800);
   }
 
   .custom-scrollbar {
     scrollbar-width: thin;
-    scrollbar-color: #1d2733 transparent;
+    scrollbar-color: #3a443b transparent;
   }
-
   .custom-scrollbar::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
   }
-
-  .custom-scrollbar::-webkit-scrollbar-track {
-    background: transparent;
-  }
-
   .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #1d2733;
-    border: 2px solid transparent;
-    background-clip: content-box;
-    border-radius: 999px;
-  }
-
-  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #2c3a4a;
-    background-clip: content-box;
-  }
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+    background: #3a443b;
+    border-radius: 3px;
   }
 }
 
@@ -135,7 +186,7 @@
 
 @keyframes slide-in {
   from {
-    transform: translateX(28px);
+    transform: translateX(-24px);
     opacity: 0;
   }
   to {
@@ -144,205 +195,206 @@
   }
 }
 
-.animate-rise {
-  animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
 .animate-fade {
-  animation: fade 0.25s ease-out both;
+  animation: fade 0.2s ease-out both;
 }
 
 .animate-slide-in {
-  animation: slide-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: slide-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-rise,
+  html {
+    scroll-behavior: auto;
+  }
   .animate-fade,
   .animate-slide-in {
     animation: none;
   }
 }
 
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-
 /* --------------------------------------------------------------------------
- * Tipografia e compactação do painel do time.
- * Regras sem @layer vencem as utilidades do Tailwind de propósito: aqui
- * controlamos tamanhos de fonte legíveis e a compactação por altura/viewport
- * para os 6 cards continuarem inteiros na tela, sem clipping.
+ * Lista do Top 8
+ * No mobile as linhas têm altura natural e rolam dentro do painel. A partir
+ * de lg (1024px) o Top 8 ocupa exatamente a altura disponível, com linhas
+ * iguais, para caber inteiro sem rolagem no desktop.
  * ------------------------------------------------------------------------ */
+@media (min-width: 1024px) {
+  .team-rows {
+    display: grid;
+    height: 100%;
+    grid-auto-rows: minmax(0, 1fr);
+  }
+  .team-rows > li {
+    max-height: 7.5rem;
+  }
+}
 
-/* Em 1024–1279px a coluna de detalhe fica estreita: o botão de copiar vira só
- * ícone para a linha de metadados do cabeçalho não truncar o nome do evento. */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .copy-label {
+.team-sprites {
+  display: flex;
+}
+
+@media (min-width: 1024px) and (max-height: 899px) {
+  .team-sprites {
     display: none;
   }
 }
 
-/* O corpo do detalhe é container dos pills; a grade é container dos cards. */
-.detail-body {
+/* --------------------------------------------------------------------------
+ * Detalhe do time
+ * Tipografia legível (>=12px) e cards que se adaptam à largura do painel.
+ * No desktop o grid ocupa o espaço livre; se a altura não comportar, o
+ * conteúdo rola em vez de ser cortado.
+ * ------------------------------------------------------------------------ */
+.detail-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.detail-inner {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
   container-type: inline-size;
-  padding-top: 6px;
-  padding-bottom: 6px;
 }
 
-.source-pill {
-  gap: 5px;
-  padding: 4px 8px;
-  font-size: 10.5px;
-  line-height: 1;
+.detail-grid {
+  display: grid;
+  gap: 0.375rem;
 }
 
-/* Painel estreito (mobile 390px ou coluna de 400px no desktop 1024px):
- * pills compactos para os 4 links do time do jogador caberem numa linha. */
-@container (max-width: 440px) {
-  .source-pill {
-    gap: 4px;
-    padding: 3px 6px;
-    font-size: 10px;
-  }
-
-  .source-pill svg {
-    width: 12px;
-    height: 12px;
-  }
+.detail-card {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
 }
 
 .detail-warning {
   display: flex;
 }
 
-.detail-grid {
-  margin-top: 4px;
-  gap: 4px;
-}
-
-.detail-card {
-  row-gap: 2px;
-  padding-top: 4px;
-  padding-bottom: 4px;
-}
-
 .detail-item-line {
-  font-size: 11px;
-  line-height: 1.15;
+  font-size: 13px;
+  line-height: 1.25;
 }
 
 .detail-moves {
-  column-gap: 8px;
-  row-gap: 2px;
+  column-gap: 0.5rem;
+  row-gap: 0.125rem;
 }
 
 .detail-moves li {
-  font-size: 11.5px;
+  font-size: 13px;
   line-height: 1.2;
 }
 
-/* Com um pouco mais de altura, itens e golpes ganham 0,5px. */
-@media (min-height: 641px) {
-  .detail-item-line {
-    font-size: 11.5px;
-  }
+.detail-card-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.625rem;
+}
 
-  .detail-moves li {
-    font-size: 12px;
+.detail-card-row .detail-moves {
+  width: 55%;
+  flex-shrink: 0;
+}
+
+@container (max-width: 379.5px) {
+  .detail-card-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.375rem;
+  }
+  .detail-card-row .detail-moves {
+    width: auto;
+  }
+  .detail-card {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+}
+
+@container (min-width: 700px) {
+  .detail-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.375rem 0.875rem;
+  }
+  .detail-identity {
+    width: 18rem;
+    flex-shrink: 0;
+  }
+  .detail-card-row {
+    flex: 1 1 0%;
+    gap: 0.75rem;
+  }
+  .detail-card-row .detail-moves {
+    width: 14rem;
   }
 }
 
 .stat-label {
   text-align: center;
-  font-size: 9px;
+  font-size: 12px;
+  font-weight: 500;
   line-height: 1;
   color: var(--color-muted);
 }
 
 .stat-value {
-  margin-top: 2px;
+  margin-top: 0.125rem;
   text-align: center;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
 
 .stat-footer {
-  margin-top: 3px;
+  margin-top: 0.25rem;
+  display: flex;
   justify-content: space-between;
-  font-size: 9px;
+  font-size: 12px;
   line-height: 1;
   color: var(--color-muted);
 }
 
-/* Cards verticais (container < 720px) são os únicos que ficam apertados com
- * pouca altura. Neles o rodapé some primeiro e depois os rótulos dos stats;
- * nos cards horizontais (>= 720px) rótulos e rodapé cabem sempre. */
-@container (max-width: 719.5px) {
-  @media (max-height: 860px) {
-    .stat-footer {
-      display: none;
-    }
+@media (min-width: 1024px) {
+  .detail-inner {
+    height: 100%;
   }
-
-  @media (max-height: 780px) {
-    .stat-label {
-      display: none;
-    }
-
-    .stat-value {
-      margin-top: 0;
-    }
-  }
-}
-
-/* <= 720px de altura: cards sem padding vertical e grade mais justa. */
-@media (max-height: 720px) {
   .detail-grid {
-    gap: 4px;
-  }
-
-  .detail-card {
-    row-gap: 0;
-    padding-top: 0;
-    padding-bottom: 0;
+    flex: 1 0 auto;
+    grid-template-rows: repeat(6, minmax(min-content, 1fr));
   }
 }
 
-/* <= 680px: o aviso de proveniência some para os cards respirarem. */
-@media (max-height: 680px) {
-  .detail-warning {
+/* Painéis estreitos (1024-1279): o botão de copiar fica só com o ícone. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .copy-label {
     display: none;
   }
 }
 
-/* <= 640px: viewport muito baixo (ex.: 390×600) — sprite e linhas menores. */
-@media (max-height: 640px) {
-  .detail-header {
-    padding-top: 6px;
-    padding-bottom: 6px;
+/* Em alturas menores no desktop, o rodapé dos stats some para os 6 cards
+ * caberem. No mobile o painel rola, então nada é escondido. */
+@media (min-width: 1024px) {
+  @container (max-width: 619.5px) {
+    @media (max-height: 840px) {
+      .stat-footer {
+        display: none;
+      }
+    }
   }
-
-  .detail-sprite {
-    width: 28px !important;
-    height: 28px !important;
+  @media (max-height: 700px) {
+    .detail-warning {
+      display: none;
+    }
   }
-
-  .detail-item-line {
-    font-size: 10.5px;
-  }
-
-  .detail-moves {
-    row-gap: 0;
-  }
-
-  .detail-moves li {
-    font-size: 11px;
-    line-height: 1.15;
+  @media (max-height: 640px) {
+    .stat-footer {
+      display: none;
+    }
   }
 }

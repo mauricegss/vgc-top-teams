@@ -2,15 +2,15 @@ import type { EventLevel } from '../../lib/types';
 
 /** Cores por nível de evento, compartilhadas entre sidebar e cabeçalho. */
 export const LEVEL_TAG: Record<EventLevel, string> = {
-  International: 'border-violet/40 bg-violet/10 text-violet-200',
-  Regional: 'border-sky/30 bg-sky/10 text-sky-200',
-  Special: 'border-line bg-white/5 text-slate-300',
-  'Premier Ball League': 'border-lime/30 bg-lime/10 text-lime',
+  International: 'border-accent/40 bg-accent/10 text-accent-soft',
+  Regional: 'border-link/35 bg-link/10 text-link-soft',
+  Special: 'border-ink-600 bg-ink-800 text-paper-dim',
+  'Premier Ball League': 'border-ok/35 bg-ok/10 text-ok',
 };
 
 export const LEVEL_DOT: Record<EventLevel, string> = {
-  International: 'bg-violet',
-  Regional: 'bg-sky',
-  Special: 'bg-slate-400',
-  'Premier Ball League': 'bg-lime',
+  International: 'bg-accent',
+  Regional: 'bg-link',
+  Special: 'bg-faint',
+  'Premier Ball League': 'bg-ok',
 };

@@ -13,6 +13,16 @@ const base = {
   focusable: false,
 };
 
+export function BrandMark(props: IconProps) {
+  return (
+    <svg {...base} strokeWidth={1.9} {...props}>
+      <circle cx="12" cy="12" r="8.4" />
+      <path d="M3.6 12h4.1M16.3 12h4.1" />
+      <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 export function ArrowRight(props: IconProps) {
   return (
     <svg {...base} {...props}>
@@ -35,6 +45,14 @@ export function ChevronLeft(props: IconProps) {
   return (
     <svg {...base} {...props}>
       <path d="m14 6-6 6 6 6" />
+    </svg>
+  );
+}
+
+export function ChevronDown(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="m6 9 6 6 6-6" />
     </svg>
   );
 }
@@ -81,16 +99,6 @@ export function Check(props: IconProps) {
   );
 }
 
-export function Trophy(props: IconProps) {
-  return (
-    <svg {...base} {...props}>
-      <path d="M8 4h8v4a4 4 0 0 1-8 0V4Z" />
-      <path d="M8 6H5.5a2.5 2.5 0 0 0 0 5H8M16 6h2.5a2.5 2.5 0 0 1 0 5H16" />
-      <path d="M12 12v4m-4 4h8m-6 0 .5-4h3l.5 4" />
-    </svg>
-  );
-}
-
 export function ShieldCheck(props: IconProps) {
   return (
     <svg {...base} {...props}>
@@ -100,11 +108,21 @@ export function ShieldCheck(props: IconProps) {
   );
 }
 
-export function Sparkles(props: IconProps) {
+/** Lápis: marca spreads recriados a partir de vídeos/relatos. */
+export function Pencil(props: IconProps) {
   return (
     <svg {...base} {...props}>
-      <path d="M12 4.5 13.6 9 18 10.6 13.6 12.2 12 16.7 10.4 12.2 6 10.6 10.4 9 12 4.5Z" />
-      <path d="M18.5 3.5v3m-1.5-1.5h3M6 16.5v2.5M4.8 17.8h2.4" />
+      <path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-4-4L4 16v4Z" />
+      <path d="m13.5 6.5 4 4" />
+    </svg>
+  );
+}
+
+/** Barras: filtro de times que têm spread publicado. */
+export function Chart(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M5 19v-5M10 19V9M15 19v-8M20 19V5" />
     </svg>
   );
 }
@@ -138,22 +156,20 @@ export function XLogo(props: IconProps) {
 
 export function Refresh(props: IconProps) {
   return (
-    <svg {...base} {...props}>
-      <path d="M20 12a8 8 0 0 1-13.7 5.6" />
-      <path d="M4 12a8 8 0 0 1 13.7-5.6" />
-      <path d="M17.7 3v3.4h-3.4" />
-      <path d="M6.3 21v-3.4h3.4" />
+    <svg {...base} strokeWidth={2} {...props}>
+      <path d="M20 6v5h-5" />
+      <path d="M4 18v-5h5" />
+      <path d="M6.1 9a7 7 0 0 1 11.3-1.9L20 11M4 13l2.6 3.9A7 7 0 0 0 17.9 15" />
     </svg>
   );
 }
 
-export function Grid(props: IconProps) {
+export function Trophy(props: IconProps) {
   return (
     <svg {...base} {...props}>
-      <rect x="4" y="4" width="6.5" height="6.5" rx="1.6" />
-      <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6" />
-      <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6" />
-      <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6" />
+      <path d="M8 4h8v4a4 4 0 0 1-8 0V4Z" />
+      <path d="M8 6H5.5a2.5 2.5 0 0 0 0 5H8M16 6h2.5a2.5 2.5 0 0 1 0 5H16" />
+      <path d="M12 12v4m-4 4h8m-6 0 .5-4h3l.5 4" />
     </svg>
   );
 }

@@ -4,16 +4,16 @@ import type { Placement, VgcEvent } from '../../lib/types';
 import { countryFlag, formatDateRange, hasRecreation, teamSpreadCount } from '../lib/format';
 import { LEVEL_TAG } from '../lib/levels';
 import { hrefFor } from '../lib/router';
-import { ArrowRight, Search, Sparkles } from './icons';
+import { ArrowRight, Chart, Pencil, Search } from './icons';
 import { PokemonSprite } from './ui';
 
 const RANK_TONE: Record<number, string> = {
-  1: 'border-amber-300/40 bg-amber-300/10 text-amber-200',
-  2: 'border-slate-300/35 bg-slate-300/10 text-slate-200',
-  3: 'border-orange-400/35 bg-orange-400/10 text-orange-200',
+  1: 'border-accent/50 bg-accent/15 text-accent-soft',
+  2: 'border-ink-600 bg-ink-800 text-paper',
+  3: 'border-warn/45 bg-warn/10 text-warn',
 };
 
-/** Coluna do meio: cabeçalho do evento + Top 8, sempre inteiro na viewport. */
+/** Coluna do meio: cabeçalho do evento + Top 8. */
 export function TeamIndex({
   event,
   activeRank,
@@ -49,58 +49,55 @@ export function TeamIndex({
   }, [event.placements, onlySpreads, query]);
 
   return (
-    <section className="flex h-full min-h-0 w-full flex-col overflow-hidden bg-ink-soft/20">
-      <header className="shrink-0 border-b border-line px-3 pb-2 pt-2.5">
-        <div className="flex items-center gap-1.5">
+    <section className="flex h-full min-h-0 w-full flex-col overflow-hidden bg-ink-950">
+      <header className="shrink-0 border-b border-ink-800 px-3.5 pb-3 pt-3.5 sm:px-4">
+        <div className="flex items-center gap-2">
           <span
-            className={`rounded border px-1.5 py-0.5 text-[10px] font-semibold uppercase leading-none tracking-wide ${
+            className={`rounded border px-2 py-0.5 text-xs font-semibold leading-none ${
               LEVEL_TAG[event.level] ?? LEVEL_TAG.Special
             }`}
           >
             {event.level}
           </span>
-          <span className="truncate text-[10.5px] text-slate-400">{event.format}</span>
-          <span className="ml-auto shrink-0 text-[10.5px] tabular-nums text-slate-500">
+          <span className="truncate text-xs text-muted">{event.format}</span>
+          <span className="ml-auto shrink-0 text-xs tabular-nums text-muted">
             {event.placements.length} teams
           </span>
         </div>
 
         <h1
-          className="mt-1.5 line-clamp-2 font-display text-[18px] font-bold leading-[1.15] tracking-tight text-white"
+          className="mt-2 line-clamp-2 font-display text-[22px] font-semibold leading-[1.1] text-paper"
           title={event.name}
         >
           {event.name}
         </h1>
-        <p className="mt-1 truncate text-[11.5px] leading-snug text-muted">
+        <p className="mt-1.5 truncate text-[13px] leading-snug text-muted">
           {formatDateRange(event.startDate, event.endDate)} · {countryFlag(event.country)}{' '}
           {event.city}
           {event.playerCount ? ` · ${event.playerCount.toLocaleString('en-US')} players` : ''}
         </p>
 
-        <div className="mt-1.5 flex items-center gap-2 text-[11px] leading-none text-muted">
-          <span className={totalSpreads > 0 ? 'text-slate-300' : 'text-sky-300/80'}>
+        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs leading-none text-muted">
+          <span className={totalSpreads > 0 ? 'text-paper-dim' : 'text-warn'}>
             {totalSpreads > 0 ? `${totalSpreads}/48 spreads` : 'No spreads published'}
           </span>
           {recreationTeams > 0 && (
-            <>
-              <span className="h-1 w-1 rounded-full bg-line" />
-              <span className="inline-flex items-center gap-1 text-amber-300/85">
-                <Sparkles className="h-3 w-3" />
-                {recreationTeams} recreated
-              </span>
-            </>
+            <span className="inline-flex items-center gap-1 text-warn">
+              <Pencil className="h-3.5 w-3.5 shrink-0" />
+              {recreationTeams} recreated
+            </span>
           )}
         </div>
 
-        <div className="mt-2 flex items-center gap-1.5">
+        <div className="mt-3 flex items-center gap-2">
           <label className="relative min-w-0 flex-1">
-            <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-faint" />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Player, Pokémon or move"
               aria-label="Search teams"
-              className="focus-ring h-8 w-full rounded-md border border-line bg-ink/70 pl-8 pr-2.5 text-[12px] text-slate-200 placeholder:text-slate-500"
+              className="h-11 w-full rounded-md border border-ink-700 bg-ink-900 pl-9 pr-3 text-base text-paper outline-none transition-colors placeholder:text-faint focus:border-accent lg:h-10 lg:text-sm"
             />
           </label>
           <button
@@ -109,44 +106,46 @@ export function TeamIndex({
             aria-pressed={onlySpreads}
             title="Only teams with spreads"
             aria-label="Only teams with spreads"
-            className={`focus-ring grid h-8 w-8 shrink-0 place-items-center rounded-md border transition-colors ${
+            className={`grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-md border transition-colors lg:h-10 lg:w-10 ${
               onlySpreads
-                ? 'border-lime/40 bg-lime/10 text-lime'
-                : 'border-line bg-ink/70 text-slate-500 hover:border-lime/25 hover:text-slate-300'
+                ? 'border-accent/50 bg-accent/10 text-accent'
+                : 'border-ink-700 bg-ink-900 text-muted hover:border-ink-600 hover:text-paper'
             }`}
           >
-            <Sparkles className="h-4 w-4" />
+            <Chart className="h-4 w-4" />
           </button>
         </div>
       </header>
 
       {totalSpreads === 0 && (
-        <p className="shrink-0 border-b border-line px-3 py-1.5 text-[11px] leading-snug text-sky-200/70">
+        <p className="shrink-0 border-b border-ink-800 px-4 py-2 text-[13px] leading-snug text-muted">
           Official lists only — no stat spreads were published for this event.
         </p>
       )}
 
       {filtered.length > 0 ? (
-        <ul className="grid min-h-0 flex-1 grid-rows-8 overflow-hidden">
-          {filtered.map((placement) => (
-            <TeamRow
-              key={placement.rank}
-              event={event}
-              placement={placement}
-              active={placement.rank === activeRank}
-            />
-          ))}
-        </ul>
+        <div className="custom-scrollbar min-h-0 flex-1 overflow-y-auto lg:overflow-hidden">
+          <ul className="team-rows">
+            {filtered.map((placement) => (
+              <TeamRow
+                key={placement.rank}
+                event={event}
+                placement={placement}
+                active={placement.rank === activeRank}
+              />
+            ))}
+          </ul>
+        </div>
       ) : (
         <div className="min-h-0 flex-1 px-4 py-10 text-center">
-          <p className="text-[13px] text-muted">No teams match that filter.</p>
+          <p className="text-sm text-muted">No teams match that filter.</p>
           <button
             type="button"
             onClick={() => {
               setQuery('');
               setOnlySpreads(false);
             }}
-            className="focus-ring mt-3 rounded border border-line px-3 py-1.5 text-[11.5px] font-medium text-slate-300 transition-colors hover:border-lime/30 hover:text-lime"
+            className="mt-3 h-10 cursor-pointer rounded-md border border-ink-700 px-4 text-[13px] font-medium text-paper-dim transition-colors hover:border-accent hover:text-accent"
           >
             Clear filters
           </button>
@@ -173,56 +172,53 @@ function TeamRow({
       <a
         href={hrefFor({ page: 'event', slug: event.slug, team: placement.rank })}
         aria-current={active ? 'true' : undefined}
-        className={`focus-ring group relative flex h-full min-w-0 items-center gap-2.5 border-b border-line-soft px-3 py-1 transition-colors ${
-          active ? 'bg-panel-2' : 'hover:bg-panel/50'
+        className={`group relative flex h-full min-w-0 items-center gap-3 border-b border-ink-800 px-3.5 py-2.5 transition-colors sm:px-4 lg:py-1.5 ${
+          active ? 'bg-ink-850' : 'hover:bg-ink-900'
         }`}
       >
-        {active && <span className="absolute inset-y-0 left-0 w-0.5 bg-lime" aria-hidden />}
+        {active && <span className="absolute inset-y-0 left-0 w-0.5 bg-accent" aria-hidden />}
 
         <span
-          className={`grid h-8 w-8 shrink-0 place-items-center rounded-md border font-display text-[13.5px] font-bold tabular-nums ${
-            RANK_TONE[placement.rank] ?? 'border-line bg-white/[0.03] text-slate-400'
+          className={`grid h-9 w-9 shrink-0 place-items-center rounded-md border font-display text-lg font-semibold leading-none tabular-nums ${
+            RANK_TONE[placement.rank] ?? 'border-ink-700 bg-ink-900 text-paper-dim'
           }`}
         >
           {placement.rank}
         </span>
 
         <span className="min-w-0 flex-1">
-          <span className="flex items-center gap-1.5">
+          <span className="flex min-w-0 items-center gap-2">
             <span
-              className={`truncate text-[14px] font-semibold ${
-                active ? 'text-white' : 'text-slate-200 group-hover:text-white'
+              className={`truncate text-[15px] font-semibold leading-tight ${
+                active ? 'text-paper' : 'text-paper-dim group-hover:text-paper'
               }`}
             >
               {placement.player}
             </span>
-            <span className="shrink-0 text-[11px] text-muted">
+            <span className="hidden shrink-0 items-center gap-1 text-xs text-muted sm:inline-flex">
               {countryFlag(placement.country)} {placement.country}
             </span>
           </span>
 
-          <span className="mt-1 flex items-center gap-1.5 text-[11px] leading-none text-muted">
-            <span>{placement.record}</span>
-            <span className="text-slate-700">·</span>
-            <span className={spreads > 0 ? 'text-slate-400' : 'text-slate-500'}>
+          <span className="mt-1 flex items-center gap-1.5 text-xs leading-none text-muted">
+            <span className="shrink-0">{placement.record}</span>
+            <span className="shrink-0 text-ink-600">·</span>
+            <span className={`truncate ${spreads > 0 ? 'text-paper-dim' : 'text-faint'}`}>
               {spreads > 0 ? `${spreads}/6 spreads` : 'no spread'}
             </span>
             {recreation && (
-              <Sparkles
-                className="h-3 w-3 text-amber-300/75"
-                aria-label="Recreated spread"
-              />
+              <Pencil className="h-3.5 w-3.5 shrink-0 text-warn" aria-label="Recreated spread" />
             )}
           </span>
 
-          <span className="mt-1.5 flex -space-x-1.5 [@media(max-height:720px)]:hidden">
+          <span className="team-sprites mt-2 items-center gap-0.5">
             {placement.team.pokemon.map((mon) => (
-              <PokemonSprite key={`${mon.species}-${mon.sprite}`} set={mon} size={22} />
+              <PokemonSprite key={`${mon.species}-${mon.sprite}`} set={mon} size={24} />
             ))}
           </span>
         </span>
 
-        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-600 transition-colors group-hover:text-lime" />
+        <ArrowRight className="h-4 w-4 shrink-0 text-faint transition-colors group-hover:text-accent" />
       </a>
     </li>
   );
